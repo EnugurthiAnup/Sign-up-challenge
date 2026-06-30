@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h3>Sign Up Form</h3>
+
+        <form method="get" action="submit">
+            <input type="email" placeholder="Email"  onchange="checkmail()" id="email">
+            <div id="message"></div>
+            <input type="password" placeholder="Password"  onchange="checkpass()" id="pass">
+            <div id="message2"></div>
+        </form>
+        <button type="submit" id="button">Sign Up</button>
+
+
+    </div>
+</body>
+<script src="./script.js"></script>
+
+</html>
